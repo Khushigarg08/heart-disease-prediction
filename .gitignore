@@ -1,0 +1,14 @@
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore temporary or backup files
+*.bak
+*.tmp
+*.log
+*.DS_Store
+
+# Ignore large or processed data files
+processed*.data
+*.zip
+*.rar
+*.tar.gz
